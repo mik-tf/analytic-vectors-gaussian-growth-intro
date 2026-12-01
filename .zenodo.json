@@ -1,0 +1,29 @@
+{
+  "upload_type": "publication",
+  "publication_type": "other",
+  "title": "How fast can a quantum state grow? Introductory text to Analytic vectors and Gaussian growth for g(Q)+g(P)",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>An introduction, in words, to how fast a simple quantum state can grow when an operator is applied as an exponential. The reader will understand what an analytic vector and Gaussian growth are, what the note proves, and which question stays open.</p>",
+  "keywords": [
+    "analytic vectors",
+    "Gaussian growth",
+    "quantum mechanics",
+    "Schrödinger representation"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24699270",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}
