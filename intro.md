@@ -16,7 +16,7 @@ header_title: "How fast can a quantum state grow?"
 \floatplacement{figure}{!ht}
 ```
 
-DOI of this text: doi:10.5281/zenodo.NNNNNNNN (to be added)
+DOI of this text: [doi:10.5281/zenodo.24703959](https://doi.org/10.5281/zenodo.24703959)
 
 This is an introductory text to the research note *Analytic vectors and Gaussian growth for $g(Q)+g(P)$* [Per26], by the same author. The note has the proofs and the code. This text has the idea, in words. It says what the note proves, which questions it shows to be the same question, and what stays open.
 
