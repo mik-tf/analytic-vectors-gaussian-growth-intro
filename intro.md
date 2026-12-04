@@ -1,8 +1,8 @@
 ---
 title: 'How fast can a quantum state grow? `\\[1.2ex]\large\itshape`{=latex} Introductory text to Analytic vectors and Gaussian growth for $g(Q)+g(P)$'
-description: "An introduction, in words, to how fast a simple quantum state can grow when an operator is applied as an exponential. The reader will understand what an analytic vector and Gaussian growth are, what the note proves, and which question stays open."
+description: "An introduction, in words, to how fast a simple quantum state can grow when an operator is applied as an exponential: what an analytic vector and Gaussian growth are, what the note proves, and which question stays open. This version is a correction: it says where the question of the note, its curve and its candidate width come from."
 author: "Michaël Perreault"
-date: "2026-12-01"
+date: "2026-12-04"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -19,6 +19,10 @@ header_title: "How fast can a quantum state grow?"
 DOI of this text: [doi:10.5281/zenodo.24703959](https://doi.org/10.5281/zenodo.24703959)
 
 This is an introductory text to the research note *Analytic vectors and Gaussian growth for $g(Q)+g(P)$* [Per26], by the same author. The note has the proofs and the code. This text has the idea, in words. It says what the note proves, which questions it shows to be the same question, and what stays open.
+
+# Correction (v1.0.3) {#correction}
+
+Version 1.0.2 of this text did not say where the question of the note comes from. It now does: the question, the curve g the note studies and its candidate width come from an earlier study by the same author [Per26a], which tests such curves numerically and proves nothing about the growth studied here. Version 1.0.2 also said that the note finds this candidate width; that was wrong: the width is the smallest of those the earlier study singled out. Nothing else in the account of the note changes, and no result of the note changes.
 
 # The objects, in words {#objects}
 
@@ -66,9 +70,9 @@ The last item needs a word. The moments of A in the vacuum are the averages of i
 
 # The question that stays open {#open-question}
 
-The note starts from a wider question, which it calls the **no-smoothing question**. Take curves g of the kind above: even, smooth, growing like |x|, and such that A is a well-defined operator with real values. Is R infinite for every such g? Equivalently: is there no such g for which the vacuum has a finite average of e to the power a times A squared, for some positive a?
+The note starts from a wider question, which it calls the **no-smoothing question**. Take curves g of the kind above: even, smooth, growing like |x|, and such that A is a well-defined operator with real values. Is R infinite for every such g? Equivalently: is there no such g for which the vacuum has a finite average of e to the power a times A squared, for some positive a? The question, and the curve g used here, come from an earlier study by the same author, on a quantum version of a bound for a clock on a light cone [Per26a].
 
-The note does not answer this. It studies one family, the curves of Figure 1, and finds one **candidate** width, about 0.798 (the square root of 2 over pi). At this width, and only at this width, two kinds of singular behaviour in the continuation of the problem into complex numbers are both absent. That is a proved fact about the method. It is a reason to look closely at this width, not a proof that anything special happens to the growth there. The curve at this width is a candidate for a finite R, that is, for a negative answer to the no-smoothing question. The note neither confirms nor excludes it. Nothing in it proves the Gaussian bound at this width, and nothing disproves it.
+The note does not answer this. It studies one family, the curves of Figure 1, and one **candidate** width, about 0.798 (the square root of 2 over pi). It is the smallest of the widths that the earlier study [Per26a] singled out as possible exceptions. The note proves that at this width, and only at this width, two kinds of singular behaviour in the continuation of the problem into complex numbers are both absent. That is a proved fact about the method. It is a reason to look closely at this width, not a proof that anything special happens to the growth there. The curve at this width is a candidate for a finite R, that is, for a negative answer to the no-smoothing question. The note neither confirms nor excludes it. Nothing in it proves the Gaussian bound at this width, and nothing disproves it.
 
 What the note does prove at this width is a partial result. Pick any time T below the square root of pi over 2, about 1.253. Up to time T, the average of |Q| in the grown states stays below one bound that serves every cut-off. The bound depends on T and may grow as T approaches 1.253. This is the case of the results above at this width. The missing step is a bound for all times at once: the average of |Q| in the grown states stays below one straight line in t, the same line for every cut-off, for all t from zero up. The note states it as an **open problem**, called Lemma D. Despite the name, Lemma D is not proved; it is a question. By the third result, Lemma D is equivalent to the Gaussian bound at this width, and its negation is equivalent to R being infinite there.
 
@@ -99,7 +103,7 @@ The note reports searches made on 30 November 2026. A search of arXiv found work
 
 # Use of AI {#use-of-ai .unnumbered}
 
-Claude (Anthropic) was used in November 2026, under the author's direction, for drafting, figures and checks.
+Claude (Anthropic) was used in November and December 2026, under the author's direction, for drafting, figures and checks.
 
 # Read the research paper {#read-the-paper .unnumbered}
 
@@ -124,5 +128,7 @@ DOI: [doi:10.5281/zenodo.24699270](https://doi.org/10.5281/zenodo.24699270)
 [Ne59] E. Nelson, Analytic vectors, *Ann. of Math.* **70** (1959), 572-615, [doi:10.2307/1970331](https://doi.org/10.2307/1970331).
 
 [Per26] M. Perreault, *Analytic vectors and Gaussian growth for $g(Q)+g(P)$*, 2026, Zenodo, [doi:10.5281/zenodo.24699270](https://doi.org/10.5281/zenodo.24699270).
+
+[Per26a] M. Perreault, *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering*, 2026, Zenodo, [doi:10.5281/zenodo.24575468](https://doi.org/10.5281/zenodo.24575468) (concept DOI, all versions).
 
 [Ze15] C. Zellner, Complex semigroups for oscillator groups, [arXiv:1506.06240](https://arxiv.org/abs/1506.06240), 2015, [doi:10.48550/arXiv.1506.06240](https://doi.org/10.48550/arXiv.1506.06240).

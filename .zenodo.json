@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>An introduction, in words, to how fast a simple quantum state can grow when an operator is applied as an exponential. The reader will understand what an analytic vector and Gaussian growth are, what the note proves, and which question stays open.</p>",
+  "description": "<p>An introduction, in words, to how fast a simple quantum state can grow when an operator is applied as an exponential: what an analytic vector and Gaussian growth are, what the note proves, and which question stays open. This version is a correction: it says where the question of the note, its curve and its candidate width come from.</p>",
   "keywords": [
     "analytic vectors",
     "Gaussian growth",
@@ -17,7 +17,7 @@
     "Schrödinger representation"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24699270",
