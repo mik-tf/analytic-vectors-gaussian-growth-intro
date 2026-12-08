@@ -2,7 +2,7 @@
 title: 'How fast can a quantum state grow? `\\[1.2ex]\large\itshape`{=latex} Introductory text to Analytic vectors and Gaussian growth for $g(Q)+g(P)$'
 description: "An introduction, in words, to how fast a simple quantum state can grow when an operator is applied as an exponential: what an analytic vector and Gaussian growth are, what the note proves, and which question stays open. This version is a correction: it says where the question of the note, its curve and its candidate width come from."
 author: "Michaël Perreault"
-date: "2026-12-04"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -19,10 +19,6 @@ header_title: "How fast can a quantum state grow?"
 DOI of this text: [doi:10.5281/zenodo.24703959](https://doi.org/10.5281/zenodo.24703959)
 
 This is an introductory text to the research note *Analytic vectors and Gaussian growth for $g(Q)+g(P)$* [Per26], by the same author. The note has the proofs and the code. This text has the idea, in words. It says what the note proves, which questions it shows to be the same question, and what stays open.
-
-# Correction (v1.0.3) {#correction}
-
-Version 1.0.2 of this text did not say where the question of the note comes from. It now does: the question, the curve g the note studies and its candidate width come from an earlier study by the same author [Per26a], which tests such curves numerically and proves nothing about the growth studied here. Version 1.0.2 also said that the note finds this candidate width; that was wrong: the width is the smallest of those the earlier study singled out. Nothing else in the account of the note changes, and no result of the note changes.
 
 # The objects, in words {#objects}
 
@@ -132,3 +128,7 @@ DOI: [doi:10.5281/zenodo.24699270](https://doi.org/10.5281/zenodo.24699270)
 [Per26a] M. Perreault, *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering*, 2026, Zenodo, [doi:10.5281/zenodo.24575468](https://doi.org/10.5281/zenodo.24575468) (concept DOI, all versions).
 
 [Ze15] C. Zellner, Complex semigroups for oscillator groups, [arXiv:1506.06240](https://arxiv.org/abs/1506.06240), 2015, [doi:10.48550/arXiv.1506.06240](https://doi.org/10.48550/arXiv.1506.06240).
+
+# Correction (v1.0.3) {#correction}
+
+Version 1.0.2 of this text did not say where the question of the note comes from. It now does: the question, the curve g the note studies and its candidate width come from an earlier study by the same author [Per26a], which tests such curves numerically and proves nothing about the growth studied here. Version 1.0.2 also said that the note finds this candidate width; that was wrong: the width is the smallest of those the earlier study singled out. Nothing else in the account of the note changes, and no result of the note changes.

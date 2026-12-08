@@ -10,4 +10,4 @@ Source: [intro.md](intro.md). PDF: [analytic-vectors-gaussian-growth-intro.pdf](
 
 ## Cite as
 
-Perreault, M. How fast can a quantum state grow? Introductory text to Analytic vectors and Gaussian growth for $g(Q)+g(P)$, version 1.0.3. https://github.com/mik-tf/analytic-vectors-gaussian-growth-intro (DOI: [10.5281/zenodo.24703959](https://doi.org/10.5281/zenodo.24703959) (all versions; v1.0.2 is [10.5281/zenodo.24707063](https://doi.org/10.5281/zenodo.24707063))). See [CITATION.cff](CITATION.cff).
+Perreault, M. How fast can a quantum state grow? Introductory text to Analytic vectors and Gaussian growth for $g(Q)+g(P)$, version 1.0.4. https://github.com/mik-tf/analytic-vectors-gaussian-growth-intro (DOI: [10.5281/zenodo.24703959](https://doi.org/10.5281/zenodo.24703959) (all versions; v1.0.2 is [10.5281/zenodo.24707063](https://doi.org/10.5281/zenodo.24707063))). See [CITATION.cff](CITATION.cff).

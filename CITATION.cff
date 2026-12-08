@@ -8,9 +8,9 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 abstract: "This version is a correction: it says where the question of the note, its curve and its candidate width come from."
-version: "1.0.3"
+version: "1.0.4"
 doi: "10.5281/zenodo.24703959"
-date-released: "2026-12-04"
+date-released: "2026-12-08"
 repository-code: "https://github.com/mik-tf/analytic-vectors-gaussian-growth-intro"
 license: CC-BY-4.0
 keywords:
